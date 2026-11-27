@@ -1,1 +1,1 @@
-# batch-45-Multi-Cloud-DevOps-with-AI-Code
+# batch-45-Multi-Cloud-DevOps-with-AI-Code for new learners
